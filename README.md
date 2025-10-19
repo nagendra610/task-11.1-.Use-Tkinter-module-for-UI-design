@@ -1,2 +1,22 @@
-# task-11.1-.Use-Tkinter-module-for-UI-design
-To use Tkinter module for UI design
+import tkinter as tk
+# Function to change font style
+def change_font():
+    label.config(font=("Arial", 18, "bold"))
+
+# Create main window
+root = tk.Tk()
+
+# Create label with desired text
+label = tk.Label(root, text="Hello, World!", font=("Helvetica", 14))
+
+# Add label to main window
+label.pack()
+
+# Create button to change font style
+button = tk.Button(root, text="Change Font", command=change_font)
+
+# Add button to main window
+button.pack()
+
+# Start the main loop
+root.mainloop()
